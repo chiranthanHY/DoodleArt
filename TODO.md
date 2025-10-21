@@ -1,0 +1,3 @@
+- [x] Add OPTIONS handler for CORS preflight requests in apps/http-backend/src/index.ts
+- [ ] Restart the HTTP backend server to apply changes
+- [ ] Test the signin request from the frontend to verify CORS is fixed
