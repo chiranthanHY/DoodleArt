@@ -16,7 +16,7 @@ export default function NavBar() {
                     <button className="text-3xl font-bold text-black flex flex-row gap-2 cursor-pointer" onClick={()=>{router.push('/')}}>
                         <Image src="/weblogo.svg" alt='logo' width={35} height={35} draggable='false' />
                         <div>
-                            Draw.io
+                            DoodleArt
                         </div>
                     </button>
 

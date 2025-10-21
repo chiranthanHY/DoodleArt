@@ -53,7 +53,7 @@ export function SignIn() {
     <div className="flex flex-col w-screen h-screen bg-[#0a0a19] items-center">
       <h1 className="text-4xl lg:text-5xl font-bold text-white flex flex-row gap-2 mt-8 lg:mt-10">
         <Image src="/weblogo.svg" alt="logo" width={45} height={45} draggable="false" />
-        <div>Draw.io</div>
+        <div>DoodleArt</div>
       </h1>
 
       <div className="flex flex-col bg-[#211e34] items-center w-82 md:w-94 lg:w-md h-max p-6 rounded-3xl mt-15 gap-8 justify-center">

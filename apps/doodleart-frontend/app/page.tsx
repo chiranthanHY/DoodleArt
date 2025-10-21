@@ -35,7 +35,7 @@ export default function Home() {
 
         {/* Tagline */}
         <p className="text-[#280f48] mt-10 lg:text-lg font-semibold mb-25">
-          Ideate, Create and Share. Simply with <span className="font-extrabold bg-amber-200 p-1 lg:p-2 rounded-xl">Draw.io</span>
+          Ideate, Create and Share. Simply with <span className="font-extrabold bg-amber-200 p-1 lg:p-2 rounded-xl">DoodleArt</span>
         </p>
 
         {/* Cards - (Outer padding wrapper) */}

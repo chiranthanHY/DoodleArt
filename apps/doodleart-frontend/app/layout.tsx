@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Draw.io",
+  title: "DoodleArt",
   description: "Online real-time canvas app",
 };
 

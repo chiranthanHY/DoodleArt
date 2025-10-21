@@ -256,7 +256,7 @@ export function DashBoard() {
                 draggable="false"
               />
               <span className="text-xl md:text-2xl lg:text-3xl font-bold text-white">
-                Draw.io
+                DoodleArt
               </span>
             </div>
 

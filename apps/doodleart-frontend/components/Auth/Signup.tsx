@@ -68,7 +68,7 @@ export function SignUp() {
           height={45}
           draggable="false"
         />
-        <div>Draw.io</div>
+        <div>DoodleArt</div>
       </h1>
 
       {/* Form Body */}

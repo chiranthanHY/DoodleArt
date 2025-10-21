@@ -16,7 +16,7 @@ export default function SideBar() {
                 <button className="text-3xl font-bold text-black flex flex-row gap-2 cursor-pointer" onClick={()=>{router.push('/')}}>
                     <Image src="/weblogo.svg" alt='logo' width={35} height={35} draggable='false' />
                     <div>
-                        Draw.io
+                        DoodleArt
                     </div>
                 </button>
 
@@ -39,7 +39,7 @@ export default function SideBar() {
                     {/* Site Logos */}
                     <button className="flex items-center mb-8 gap-2.5 cursor-pointer" onClick={()=>{router.push('/')}}>
                         <Image src="/weblogo.svg" alt='logo' width={30} height={30} draggable='false' />
-                        <h2 className="text-3xl font-bold text-black">Draw.io</h2>
+                        <h2 className="text-3xl font-bold text-black">DoodleArt</h2>
                     </button>
 
                     {/* Buttons */}
