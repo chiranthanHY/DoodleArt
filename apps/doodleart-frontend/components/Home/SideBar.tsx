@@ -74,7 +74,7 @@ export default function SideBar() {
                                 </button>
                             </a>
 
-                            <a href="https://github.com/chiranthanHY/Draw.io">
+                            <a href="https://github.com/chiranthanHY/DoodleArt">
                                 <button className="hover:bg-[#b59fc45c] w-full text-left p-1 rounded-lg flex gap-2 cursor-pointer">
                                     <div className="w-8 h-8 flex items-center justify-center">
                                         <Image src="/github.svg" alt="github" width={24} height={24} draggable="false" />

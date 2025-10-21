@@ -37,7 +37,7 @@ export default function NavBar() {
                             <Image src='/discord.svg' alt="github" width={38} height={38} draggable='false' />
                         </button>
                     </a>
-                    <a href="https://github.com/chiranthanHY/Draw.io">
+                    <a href="https://github.com/chiranthanHY/DoodleArt">
                         <button className="p-2 rounded-2xl hover:bg-[#b59fc45c] cursor-pointer">
                             <Image src='/github.svg' alt="github" width={35} height={35} draggable='false' />
                         </button>
